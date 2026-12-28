@@ -62,6 +62,8 @@ Set `LIBERO_PLUS_ROOT` to the LIBERO-Plus checkout. For RoboTwin, set `ROBOTWIN_
 
 ## Prepare Data and Checkpoints
 
+Model weights are available on [Hugging Face](https://huggingface.co/liwei2013/ConsisVLA-4D-pp).
+
 For evaluation, point `CKPT_DIR` to the **20,000-step LIBERO checkpoint**. Keep the two entries together for offline inference.
 
 ```text
