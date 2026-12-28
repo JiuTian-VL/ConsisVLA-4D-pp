@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this software and acknowledge the upstream projects listed in THIRD_PARTY_NOTICES.md. A public paper identifier has not yet been supplied."
+type: software
+title: "ConsisVLA-4D++"
+authors:
+  - name: "ConsisVLA-4D++ contributors"
+version: 0.1.0
+repository-code: "https://github.com/Minijie3/openpi-consis-forcing"
+license: Apache-2.0

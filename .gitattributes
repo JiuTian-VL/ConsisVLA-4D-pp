@@ -1,0 +1,12 @@
+.env.local export-ignore
+.agents export-ignore
+.codex export-ignore
+.aws export-ignore
+assets export-ignore
+checkpoints export-ignore
+eval_logs export-ignore
+eval_videos export-ignore
+releases export-ignore
+dist export-ignore
+examples/libero/config/config.yaml export-ignore
+_TPAMI_26__ConsisVLA_4D___v2.pdf export-ignore

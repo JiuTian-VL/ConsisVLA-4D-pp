@@ -1,0 +1,18 @@
+ConsisVLA-4D++
+
+This project contains modifications to OpenPI by Physical Intelligence.
+The OpenPI copyright and Apache-2.0 license are retained in LICENSE.
+
+VideoSAUR code is included under its MIT license, retained at
+licenses/VIDEOSAUR-LICENSE.
+
+CLEVRER VideoSAUR encoder weights are from HazelNam/CJEPA on Hugging Face,
+whose model repository declares Apache-2.0. See licenses/CJEPA-WEIGHTS-LICENSE
+and licenses/encoder_provenance.json for the verified file identity and source.
+
+VGGT and DINOv2-derived components retain their original file headers.
+Additional license texts are included in licenses/. See THIRD_PARTY_NOTICES.md.
+
+Model weights, tokenizers, datasets, and simulator assets have their own terms.
+LICENSE_GEMMA.txt is retained for the Gemma/PaliGemma-derived components.
+The top-level source license is not a blanket license for every model asset.

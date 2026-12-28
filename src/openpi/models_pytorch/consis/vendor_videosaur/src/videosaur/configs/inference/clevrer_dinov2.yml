@@ -1,0 +1,11 @@
+checkpoint: null
+model_config: ../videosaur/clevrer_dinov2_hf.yml
+n_slots: 7
+input:
+  path: null
+  type: video
+  transforms:
+    dataset_type: video
+    input_size: 196
+output:
+  save_path: null

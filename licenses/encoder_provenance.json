@@ -1,0 +1,19 @@
+{
+  "verified_on": "2026-12-26",
+  "videosaur": {
+    "publisher": "C-JEPA / HazelNam",
+    "repo_id": "HazelNam/CJEPA",
+    "filename": "clevrer_videosaur_model.ckpt",
+    "file_revision": "f7edd9c2948622661bf301dec4b17587fd0e8d8b",
+    "download_url": "https://huggingface.co/HazelNam/CJEPA/resolve/f7edd9c2948622661bf301dec4b17587fd0e8d8b/clevrer_videosaur_model.ckpt",
+    "file_page": "https://huggingface.co/HazelNam/CJEPA/blob/main/clevrer_videosaur_model.ckpt",
+    "upstream_readme": "https://github.com/galilai-group/cjepa#2-model-checkpoints",
+    "size_bytes": 139079967,
+    "sha256": "6eea3d9054f266623d84ab25401d6206e8a26c7971a799def5768d2c6d5e301a",
+    "local_file_matches_published_sha256": true,
+    "publisher_declared_license": "apache-2.0",
+    "license_source": "https://huggingface.co/HazelNam/CJEPA",
+    "source_code_license": "MIT; see licenses/VIDEOSAUR-LICENSE"
+  },
+  "scope": "External VideoSAUR encoder only. This is not the Consis policy download URL."
+}

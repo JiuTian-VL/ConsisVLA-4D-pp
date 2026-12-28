@@ -1,0 +1,12 @@
+.venv
+checkpoints
+data
+assets
+eval_logs
+eval_videos
+.git
+.env.local
+releases
+dist
+visualize_scripts/outputs
+_TPAMI_26__ConsisVLA_4D___v2.pdf

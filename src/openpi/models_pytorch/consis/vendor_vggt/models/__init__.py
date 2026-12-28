@@ -1,0 +1,1 @@
+"""Vendored VGGT model components."""
